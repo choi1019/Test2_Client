@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run streaming_client",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/streaming_client",
+      "args": [],
+      "cwd": "${workspaceFolder}/build",
+      "noDebug": true,
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb",
+      "preLaunchTask": "build streaming_client",
+      "presentation": {
+        "group": "streaming_client",
+        "order": 1
+      }
+    },
+    {
+      "name": "Debug streaming_client",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/streaming_client",
+      "args": [],
+      "cwd": "${workspaceFolder}/build",
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb",
+      "preLaunchTask": "build streaming_client",
+      "presentation": {
+        "group": "streaming_client",
+        "order": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "configure",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "default"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "build streaming_client",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "streaming_client"],
+      "dependsOn": "configure",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "build test_client",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "test_client"],
+      "dependsOn": "configure",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "test",
+      "type": "shell",
+      "command": "ctest",
+      "args": ["--preset", "default"],
+      "dependsOn": "build test_client",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "cmake.useCMakePresets": "always",
+  "cmake.configurePreset": "default",
+  "cmake.buildPreset": "default",
+  "cmake.testPreset": "default",
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.generator": "Ninja",
+  "cmake.configureOnOpen": true,
+  "cmake.configureArgs": [
+    "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+  ],
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/**",
+    "/usr/include",
+    "/usr/include/opencv4",
+    "/usr/include/x86_64-linux-gnu/qt6",
+    "/usr/include/x86_64-linux-gnu/qt6/QtCore",
+    "/usr/include/x86_64-linux-gnu/qt6/QtGui",
+    "/usr/include/x86_64-linux-gnu/qt6/QtWidgets",
+    "/usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++"
+  ],
+  "clangd.arguments": [
+    "--compile-commands-dir=${workspaceFolder}/build"
+  ],
+  "cmake.ctestArgs": [
+    "--output-on-failure"
+  ]
+}
